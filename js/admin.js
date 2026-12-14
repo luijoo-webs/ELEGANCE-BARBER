@@ -3,8 +3,8 @@ import {
   sb, State, $, $$, esc, safeUrl, money, priceLabel, durLabel, DAYS, DAYS_SHORT, todayYmd, addDays, mondayOf, weekday, ymd, toIso, hhmm,
   fmtTime, fmtDate, fmtDay, fmtDateTime, minutes, fromMinutes, shortTime, STATUS, statusBadge, friendly, toast, loader, emptyState,
   formData, setMsg, busy, modal, confirmDialog, uploadImage, loadPublic, isAdmin, isBarber, extrasText, extrasTotal, prodMini
-} from "./core.js?v=20261125b";
-import { svcPhoto } from "./public.js?v=20261125b";
+} from "./core.js?v=20261214a";
+import { svcPhoto } from "./public.js?v=20261214a";
 
 // El tercer dato abre un grupo en el menú.
 const SECTIONS = [
